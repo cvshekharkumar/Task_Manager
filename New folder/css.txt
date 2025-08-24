@@ -1,0 +1,442 @@
+/* General Body and Container */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333333;
+    background-color: #ffffff;
+    padding-top: 90px; /* enough for fixed header */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styling */
+.main-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333333;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+/* Main Navigation */
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.main-nav ul li {
+    margin-left: 30px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #555555;
+    font-weight: 600;
+    font-size: 1.05em;
+    transition: color 0.3s;
+    padding: 5px 0;
+}
+
+.main-nav ul li a:hover {
+    color: #00FF00;
+}
+
+/* Admissions Button */
+.main-nav ul li .nav-button {
+    background-color: #FF5555;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    margin-left: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+    border: none;
+}
+
+.main-nav ul li .nav-button:hover {
+    background-color: #CC4444;
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+/* Notification Icon Styling (add your class/id as needed) */
+.notification-wrap {
+    margin-right: 20px;
+    position: relative;
+    display: inline-block;
+}
+.notification-icon {
+    background: #fff;
+    border-radius: 20px;
+    padding: 8px 14px;
+    border: 1px solid #FF5555;
+    font-size: 1.08em;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.notification-count {
+    background: #00FF00;
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.95em;
+    border-radius: 10px;
+    padding: 1px 8px;
+    position: absolute;
+    top: -8px;
+    right: -10px;
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+.menu-toggle span {
+    display: block;
+    width: 30px;
+    height: 5px;
+    background: #333;
+    margin: 7px 0;
+    border-radius: 2px;
+}
+
+/* Responsive Navigation */
+@media (max-width: 900px) {
+    .main-header {
+        padding: 12px 0;
+    }
+    body {
+        padding-top: 120px;
+    }
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.07);
+        padding: 23px 0;
+        border-top: 1px solid #eee;
+    }
+    .main-nav.active {
+        display: flex;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        width: 100%;
+    }
+    .main-nav ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+    .main-nav ul li a {
+        display: block;
+        padding: 12px 0;
+    }
+    .main-nav ul li .nav-button {
+        margin-left: 0;
+        width: 80%;
+        margin: 15px auto 0 auto;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    background-color: #f0f8ff;
+    padding: 100px 0;
+    text-align: center;
+    min-height: 500px;
+}
+.hero-section h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.5em;
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px #0009;
+}
+.hero-section .tagline {
+    font-size: 1.8em;
+    color: #fff;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 8px #0009;
+}
+
+/* Enroll Button */
+.primary-button, .button {
+    background-color: #00FF00;
+    color: #fff;
+    border-radius: 30px;
+    padding: 18px 42px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 1.3em;
+    transition: background-color 0.3s, transform 0.3s;
+    display: inline-block;
+    margin-top: 20px;
+}
+.primary-button:hover, .button:hover {
+    background-color: orange;
+    transform: translateY(-2px);
+}
+
+/* Section Titles */
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.7em;
+    color: #222;
+    text-align: center;
+    margin: 60px 0 40px 0;
+}
+
+/* Welcome Section and Snapshot Cards */
+.welcome-learn {
+    text-align: center;
+    padding: 80px 16px 50px 16px;
+}
+.welcome-learn h2, .welcome-learn h1 {
+    font-size: 2.1em;
+    font-weight: bold;
+}
+.welcome-learn .welcome-text {
+    max-width: 600px;
+    margin: 30px auto;
+    font-size: 1.02em;
+    color: #444;
+    line-height: 1.8;
+}
+
+.quick-stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.stat-item {
+    background: #FFD700;
+    border-radius: 16px;
+    padding: 27px 32px;
+    min-width: 240px;
+    font-weight: bold;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    font-size: 1.35em;
+    text-align: center;
+    margin-bottom: 10px;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+.stat-item small, .stat-label {
+    display: block;
+    font-size: 0.9em;
+    font-weight: normal;
+    color: #333;
+    margin-top: 6px;
+}
+.stat-item:hover {
+    background: pink;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.13);
+}
+
+/* Courses Section */
+.section-primary-bg {
+    background-color: #fffacd;
+    padding: 80px 0;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px,1fr));
+    gap: 34px;
+    justify-content: center;
+    margin: 30px 0 0 0;
+}
+
+.course-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.075);
+    padding: 38px 22px 38px 22px;
+    text-align: center;
+    transition: transform 0.9s cubic-bezier(.65,.05,.36,1), box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.course-card:hover {
+    transform: rotate3d(1, 1, 1, 360deg);
+    box-shadow: 0 18px 28px rgba(0,0,0,0.13);
+    z-index: 1;
+}
+.course-card .card-icon img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 12px;
+}
+.course-card .card-title {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+.course-card .card-description {
+    font-size: 1.02em;
+    color: #666;
+    margin-bottom: 25px;
+}
+.course-card .card-button {
+    background-color: #FF5555;
+    color: #fff;
+    padding: 13px 0;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    width: 90%;
+    margin: 0 auto;
+    transition: background-color 0.3s;
+    border: none;
+    margin-top: 9px;
+}
+.course-card .card-button:hover {
+    background: #800080;
+}
+
+@media (max-width: 900px) {
+    .courses-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+@media (max-width: 600px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .main-header {
+        padding: 10px 0;
+    }
+    .hero-section {
+        padding: 65px 0;
+        min-height: 330px;
+    }
+    .section-title {
+        font-size: 1.5em;
+        margin: 30px 0 25px 0;
+    }
+    body {
+        padding-top: 131px;
+    }
+}
+
+/* Miscellaneous: Just for consistent blocks and backgrounds */
+.section-light-bg {
+    background: #fff;
+    padding: 60px 0;
+}
+
+@media (max-width: 900px) {
+    .quick-stats-grid {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .stat-item {
+        min-width: 160px;
+        font-size: 1.1em;
+    }
+}
+
+/* Footer */
+.main-footer {
+    background: #333333;
+    color: #fff;
+    padding: 60px 0 18px 0;
+}
+
+.main-footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+.footer-col {
+    flex: 1;
+    min-width: 210px;
+    margin: 0 15px;
+}
+.footer-col h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.12em;
+    margin-bottom: 14px;
+    color: #00FF00;
+}
+.footer-col p,
+.footer-col ul li a {
+    font-size: 1em;
+    line-height: 1.8;
+    color: #cccccc;
+    text-decoration: none;
+}
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-col ul li {
+    margin-bottom: 9px;
+}
+.footer-col ul li a:hover {
+    color: #fff;
+}
+
+/* For All Images - just in case */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Call Buttons, Utility Classes, etc. as needed... */
+
+/* Adjust as you need for your icons, events, testimonials, etc. */
+
